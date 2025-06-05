@@ -1,0 +1,40 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #0d0d19;
+  overflow: hidden;
+  font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+}
+
+.counter-container {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+}
+
+.neon-counter {
+  font-size: 2.2rem;
+  color: #24ede2;
+  background: transparent;
+  border: 3px solid #24ede2;
+  border-radius: 20px;
+  padding: 18px 42px;
+  box-shadow: 0 0 16px #24ede2, 0 0 40px #24ede2cc inset;
+  cursor: pointer;
+  outline: none;
+  transition: box-shadow 0.2s, color 0.2s;
+  text-shadow: 0 0 8px #24ede2, 0 0 16px #24ede299;
+  margin-top: 0;
+  animation: neon-btn-pulse 2s infinite alternate;
+}
+
+@keyframes neon-btn-pulse {
+  to {
+    box-shadow: 0 0 34px #24ede2, 0 0 60px #24ede2cc inset;
+    color: #fff;
+  }
+}

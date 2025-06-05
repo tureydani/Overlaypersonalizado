@@ -1,0 +1,169 @@
+.overlay-bg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(13,13,25, 0.85);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  z-index: 999;
+  pointer-events: none;
+}
+
+.overlay-content {
+  width: 100vw;
+  max-width: 600px;
+  margin-bottom: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.overlay-title {
+  color: #fff;
+  font-size: 2.3rem;
+  margin-bottom: 22px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 12px #24ede2, 0 0 24px #24ede2;
+  font-weight: 900;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+  pointer-events: none;
+}
+
+.overlay-neon-cards {
+  display: flex;
+  gap: 32px;
+  margin-top: 16px;
+  margin-bottom: 26px;
+}
+
+.neon-card {
+  position: relative;
+  background: rgba(30, 30, 50, 0.98);
+  border-radius: 22px;
+  min-width: 180px;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 500;
+  box-shadow:
+    0 0 24px 2px #24ede2,
+    0 0 16px 0 #24ede2 inset;
+  border: 3px solid #24ede2;
+  transition: box-shadow 0.3s;
+  overflow: visible;
+  animation: neon-pulse 2s infinite alternate;
+  pointer-events: none;
+}
+
+.neon-card span {
+  z-index: 2;
+  position: relative;
+}
+
+.neon-1 {
+  box-shadow:
+    0 0 24px 2px #24ede2,
+    0 0 12px 0 #24ede2 inset;
+  border-color: #24ede2;
+}
+.neon-2 {
+  box-shadow:
+    0 0 24px 2px #e75aff,
+    0 0 12px 0 #e75aff inset;
+  border-color: #e75aff;
+  animation: neon-pulse2 2s infinite alternate;
+}
+
+.neon-dot {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #24ede2 60%, transparent 100%);
+  box-shadow: 0 0 18px 6px #24ede2, 0 0 36px 16px #24ede255;
+  animation: dot-glow 1.6s infinite alternate;
+  z-index: 1;
+}
+.neon-2 .neon-dot {
+  background: radial-gradient(circle, #e75aff 60%, transparent 100%);
+  box-shadow: 0 0 18px 6px #e75aff, 0 0 36px 16px #e75aff66;
+  animation-delay: 0.8s;
+}
+
+@keyframes neon-pulse {
+  to {
+    box-shadow:
+      0 0 42px 8px #24ede2,
+      0 0 28px 2px #24ede2 inset;
+  }
+}
+@keyframes neon-pulse2 {
+  to {
+    box-shadow:
+      0 0 42px 8px #e75aff,
+      0 0 28px 2px #e75aff inset;
+  }
+}
+@keyframes dot-glow {
+  to {
+    box-shadow: 0 0 28px 12px #24ede2cc, 0 0 56px 24px #24ede299;
+  }
+}
+
+.neon-text {
+  color: #24ede2;
+  text-shadow: 0 0 6px #24ede2, 0 0 12px #24ede2;
+  font-weight: bold;
+}
+
+.tiktok-info {
+  margin-top: 18px;
+  color: #fff;
+  font-size: 1.18rem;
+  letter-spacing: 1.2px;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.neon-tiktok {
+  padding: 7px 18px;
+  border-radius: 14px;
+  border: 2px solid #e75aff;
+  box-shadow: 0 0 12px #e75aff, 0 0 24px #e75aff77;
+  background: rgba(30, 30, 50, 0.98);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  text-shadow: 0 0 6px #e75aff, 0 0 12px #e75aff;
+}
+
+@media (max-width: 600px) {
+  .overlay-content {
+    max-width: 98vw;
+  }
+  .overlay-neon-cards {
+    flex-direction: column;
+    gap: 18px;
+    width: 95vw;
+    align-items: center;
+  }
+  .neon-card {
+    min-width: 78vw;
+  }
+  .counter-container {
+    top: 6%;
+  }
+}
