@@ -4,8 +4,18 @@ import "./Overlay.css";
 export default function Overlay() {
   return (
     <div className="overlay-bg">
+      <div className="overlay-bg-effects" />
       <div className="overlay-content">
+        <div className="overlay-live">
+          <span className="live-dot" />
+          EN VIVO
+        </div>
         <h1 className="overlay-title">¡Stream de Videojuegos!</h1>
+        <div className="overlay-camera-row">
+          <div className="camera-frame">
+            <span className="camera-label">CAMARA</span>
+          </div>
+        </div>
         <div className="overlay-neon-cards">
           <div className="neon-card neon-1">
             <div className="neon-dot" />

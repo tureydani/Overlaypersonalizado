@@ -32,9 +32,25 @@ body, html, #root {
   animation: neon-btn-pulse 2s infinite alternate;
 }
 
+.neon-counter.bump {
+  animation: neon-btn-pulse 2s infinite alternate, counter-bump 220ms ease-out;
+}
+
 @keyframes neon-btn-pulse {
   to {
     box-shadow: 0 0 34px #24ede2, 0 0 60px #24ede2cc inset;
     color: #fff;
+  }
+}
+
+@keyframes counter-bump {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
   }
 }
